@@ -10,7 +10,7 @@ vi interfaces
 
 
 参考如下代码：
-
+```
 `# interfaces(5) file used by ifup(8) and ifdown(8)`
 `# Please note that this file is written to be used with dhcpcd`
 `# For static IP, consult /etc/dhcpcd.conf and 'man dhcpcd.conf'`
@@ -23,6 +23,7 @@ vi interfaces
 `iface wlan0 inet dhcp`
         `wpa-ssid "walkghost"`
         `wpa-psk "walkghost"`
+```
 
 重启！！
 
